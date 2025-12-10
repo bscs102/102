@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGN UP</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet"> 
+    
+    <link rel="stylesheet" href="index (1).css">
+</head>
+<body>
+
+    <form class="auth-form" action="/submit-signup" method="POST">
+        <h2>SIGN UP</h2>
+
+        <div class="form-group">
+            <label for="name">FULL NAME</label>
+            <input type="text" id="name" name="fullname" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email-up">EMAIL ADDRESS</label>
+            <input type="email" id="email-up" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password-up">PASSWORD</label>
+            <input type="password" id="password-up" name="password" required minlength="8">
+        </div>
+
+        <button type="submit" class="submit-btn">SIGN UP</button>
+
+        <p class="switch-link">
+            ALREADY HAVE AN ACCOUNT? <a href="index 1.html">SIGN IN</a>
+        </p>
+    </form>
+
+</body>
+</html>

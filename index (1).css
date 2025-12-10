@@ -1,0 +1,122 @@
+/* Custom Font Imports (Kailangan nasa HTML head ito) */
+/*
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet"> 
+*/
+
+/* --- Global Reset and Variables --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root {
+    /* Your Color Palette */
+    --primary-color: #975f0c; /* Main action color (e.g., Button) */
+    --accent-color: #e08b0b; /* Highlight color (e.g., Links, Hover) */
+    --secondary-color: #3D1203; /* Form Card background */
+    --white: #7a350d; /* Text color for Headings/Labels */
+    --light-bg: #582b11; /* Page background */
+}
+
+/* --- Body and Layout (Centering the form) --- */
+body {
+    font-family: 'Playfair Display', serif; /* Main font */
+    background-color: var(--light-bg); /* Dark Page Background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* --- Auth Form Container --- */
+.auth-form {
+    background: var(--secondary-color); /* White Form Card */
+    padding: 35px 40px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 420px;
+}
+
+.auth-form h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--white); /* Brown Heading Text */
+    font-family: 'Bungee Spice', sans-serif; /* Heading Font Style */
+    font-size: 2.2em;
+}
+
+/* --- Input Grouping and Labels --- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--white); /* Brown Label Text */
+    font-size: 14px;
+}
+
+/* --- Input Fields --- */
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; 
+    font-size: 16px;
+    color: #333; /* Dark text for inputs */
+    font-family: 'Playfair Display', serif;
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(151, 95, 12, 0.2);
+    outline: none;
+}
+
+/* --- Submit Button --- */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+    font-family: 'Playfair Display', serif;
+}
+
+.submit-btn:hover {
+    background-color: var(--accent-color);
+}
+
+/* --- Switch Link --- */
+.switch-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 15px;
+    color: #666; 
+}
+
+.switch-link a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    font-family: 'Playfair Display', serif;
+}
+
+.switch-link a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
